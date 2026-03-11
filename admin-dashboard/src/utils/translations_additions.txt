@@ -1,0 +1,31 @@
+# Missing Spanish Translations
+
+# Dashboard Section (add after dashboard.adminSubtitle)
+/^    'dashboard\.adminSubtitle':.*$/a\    'dashboard.browseAvailableSessions': 'Explorar Sesiones Disponibles',\n    'dashboard.newSessionRequest': 'Nueva Solicitud de Sesión',\n    'dashboard.parentSubtitle': '¿Listo para reservar sesiones de enriquecimiento para tu hijo?',\n    'dashboard.providerSubtitle': 'sesiones esperando tu experiencia',\n    'dashboard.recentSessionRequests': 'Solicitudes de Sesión Recientes',
+
+# Login Section
+/^    'login\.heroSubtitle':.*'children with autism\.'.*$/a\    'login.verifiedProviders': 'Proveedores Verificados',\n    'login.popularSessions': 'Sesiones Populares',
+
+# Register Section  
+/^    'register\.verifiedProviders':.*$/a\    'register.sessionsCompleted': 'Sesiones Completadas',
+
+# RegisterForm Section
+/^    'registerForm\.admin':.*$/a\    'registerForm.parent': 'Padre/Madre',\n    'registerForm.provider': 'Proveedor de Enriquecimiento',\n    'registerForm.provideSessions': 'Ofrecer sesiones de enriquecimiento',\n    'registerForm.requestSessions': 'Solicitar sesiones de enriquecimiento',
+
+# RequestDetail Section
+/^    'requestDetail\.amountToPay':.*$/a\    'requestDetail.parent': 'Padre/Madre',\n    'requestDetail.parentBudget': 'Presupuesto del Padre/Madre',\n    'requestDetail.provider': 'Proveedor',
+
+# AvailableJobs Section
+/^    'availableJobs\.parentBudget':.*$/a\    'availableJobs.parentBudget': 'Presupuesto del padre/madre:',
+
+# Role Labels Section
+/^    'role\.admin':.*$/a\    'role.parent': 'Padre/Madre',\n    'role.provider': 'Proveedor',
+
+# Demo Section
+/^    'demo\.admin':.*$/a\    'demo.parent': 'Padre/Madre',\n    'demo.provider': 'Proveedor',
+
+# Service Activity Labels
+/^    'service\.outdoorLighting':.*$/a\    'service.artTherapy': 'Arte y Expresión Creativa',\n    'service.cognitiveGames': 'Actividades Cognitivas',\n    'service.lifeSkills': 'Entrenamiento de Habilidades de Vida',\n    'service.musicRhythm': 'Música y Ritmo',\n    'service.outdoorExploration': 'Exploración al Aire Libre',\n    'service.sensoryPlay': 'Juego Sensorial',\n    'service.socialSkills': 'Grupo de Habilidades Sociales',
+
+# Stats & Tables
+/^    'stats\.requests':.*$/a\    'stats.providers': 'Proveedores',\n    'table.parent': 'Padre/Madre',\n    'users.parent': 'Padre/Madre',\n    'users.provider': 'Proveedor',

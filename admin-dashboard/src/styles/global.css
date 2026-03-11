@@ -1,0 +1,145 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased text-gray-900 dark:text-gray-100 font-sans;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-300 dark:bg-gray-600 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-400 dark:bg-gray-500;
+  }
+}
+
+@layer components {
+  /* Smooth page transitions */
+  .page-enter {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  .page-enter-active {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 200ms ease-out, transform 200ms ease-out;
+  }
+
+  /* Card hover lift effect */
+  .card-hover {
+    @apply transition-all duration-200 ease-out;
+  }
+  .card-hover:hover {
+    @apply shadow-lg -translate-y-0.5;
+  }
+
+  /* Gradient backgrounds */
+  .gradient-hero {
+    background: linear-gradient(135deg, #0d9488 0%, #0f766e 50%, #115e59 100%);
+  }
+  .gradient-hero-dark {
+    background: linear-gradient(135deg, #115e59 0%, #134e4a 50%, #042f2e 100%);
+  }
+  .gradient-accent {
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  }
+  .gradient-stat-1 {
+    background: linear-gradient(135deg, #0d9488 0%, #14b8a6 100%);
+  }
+  .gradient-stat-2 {
+    background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+  }
+  .gradient-stat-3 {
+    background: linear-gradient(135deg, #8b5cf6 0%, #a78bfa 100%);
+  }
+  .gradient-stat-4 {
+    background: linear-gradient(135deg, #ec4899 0%, #f472b6 100%);
+  }
+
+  /* Pulse animation for timeline */
+  .pulse-dot {
+    @apply relative;
+  }
+  .pulse-dot::after {
+    content: '';
+    @apply absolute inset-0 rounded-full;
+    animation: pulse-ring 2s ease-out infinite;
+    background: inherit;
+  }
+  @keyframes pulse-ring {
+    0% { transform: scale(1); opacity: 0.6; }
+    100% { transform: scale(2.2); opacity: 0; }
+  }
+
+  /* Status row borders */
+  .status-border-pending { @apply border-l-4 border-l-yellow-400; }
+  .status-border-quoted { @apply border-l-4 border-l-orange-400; }
+  .status-border-contracted { @apply border-l-4 border-l-teal-400; }
+  .status-border-in_progress { @apply border-l-4 border-l-indigo-400; }
+  .status-border-evidence_submitted { @apply border-l-4 border-l-purple-400; }
+  .status-border-completed { @apply border-l-4 border-l-green-400; }
+  .status-border-paid { @apply border-l-4 border-l-emerald-500; }
+  .status-border-cancelled { @apply border-l-4 border-l-red-400; }
+
+  /* Category top borders for cards */
+  .category-border-landscaping { @apply border-t-4 border-t-green-500; }
+  .category-border-plumbing { @apply border-t-4 border-t-blue-500; }
+  .category-border-electrical { @apply border-t-4 border-t-yellow-500; }
+  .category-border-painting { @apply border-t-4 border-t-pink-500; }
+  .category-border-cleaning { @apply border-t-4 border-t-cyan-500; }
+  .category-border-general { @apply border-t-4 border-t-gray-500; }
+
+  /* ── Landing Page ── */
+  .font-serif-display {
+    font-family: 'DM Serif Display', serif;
+  }
+
+  .landing-section {
+    @apply px-[5%] py-24;
+  }
+
+  /* Scroll reveal animation */
+  .scroll-reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .scroll-reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Landing hero staggered fade-up */
+  .landing-fade-1 { opacity: 0; animation: landingFadeUp 0.7s 0.2s forwards; }
+  .landing-fade-2 { opacity: 0; animation: landingFadeUp 0.7s 0.35s forwards; }
+  .landing-fade-3 { opacity: 0; animation: landingFadeUp 0.7s 0.5s forwards; }
+  .landing-fade-4 { opacity: 0; animation: landingFadeUp 0.7s 0.65s forwards; }
+  .landing-fade-5 { opacity: 0; animation: landingFadeUp 0.7s 0.8s forwards; }
+  .landing-fade-6 { opacity: 0; animation: landingFadeUp 0.7s 0.95s forwards; }
+
+  @keyframes landingFadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes landingPulse {
+    0%, 100% { transform: scale(1); opacity: 0.6; }
+    50% { transform: scale(1.15); opacity: 1; }
+  }
+  .landing-pulse { animation: landingPulse 6s ease-in-out infinite; }
+  .landing-pulse-reverse { animation: landingPulse 8s ease-in-out infinite reverse; }
+}
